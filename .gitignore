@@ -4,14 +4,14 @@ node_modules/
 .pnp.js
 
 # ── Environment variables (NEVER commit) ──────────────────────
-.env
-.env.local
-.env.development
-.env.development.local
-.env.test
-.env.test.local
-.env.production
-.env.production.local
+# .env
+# .env.local
+# .env.development
+# .env.development.local
+# .env.test
+# .env.test.local
+# .env.production
+# .env.production.local
 
 # ── Build outputs ─────────────────────────────────────────────
 dist/
