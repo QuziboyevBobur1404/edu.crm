@@ -1,11 +1,18 @@
 import type { Metadata } from 'next';
-import { Inter } from 'next/font/google';
+import localFont from 'next/font/local';
 import { Providers } from '@/components/providers';
 import { AnimatedBackground } from '@/components/layout/animated-background';
 import { Toaster } from 'sonner';
 import '@/styles/globals.css';
 
-const inter = Inter({ subsets: ['latin'], variable: '--font-sans' });
+const inter = localFont({
+  src: [
+    { path: '../../public/fonts/InterVariable.woff2', style: 'normal' },
+    { path: '../../public/fonts/InterVariable-Italic.woff2', style: 'italic' },
+  ],
+  variable: '--font-sans',
+  display: 'swap',
+});
 
 export const metadata: Metadata = {
   title: 'EduCRM — Ta\'lim Markazi Boshqaruv Tizimi',
