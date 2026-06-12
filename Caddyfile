@@ -1,0 +1,15 @@
+{
+	email {$ACME_EMAIL}
+}
+
+{$DOMAIN} {
+	encode zstd gzip
+
+	# Backend: REST API, Swagger, file uploads, Socket.io —
+	# barchasi educrm.uz/api, /uploads, /socket.io ostida ishlaydi
+	@backend path /api/* /uploads/* /socket.io/* /health
+	reverse_proxy @backend backend:3001
+
+	# Qolgan barcha so'rovlar — Next.js frontend
+	reverse_proxy frontend:3000
+}
